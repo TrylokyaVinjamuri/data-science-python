@@ -127,6 +127,29 @@ It demonstrates practical implementation of data science concepts using real-wor
 - Jupyter Notebook
 
 
+## Repository Structure
+
+```text
+data-science-python/
+│
+├── 01_numpy_operations.ipynb
+├── 02_pandas_dataframes.ipynb
+├── 03_pandas_data_manipulation.ipynb
+├── 04_matplotlib_visualization.ipynb
+├── 05_seaborn_visualization.ipynb
+├── 06_data_cleaning.ipynb
+├── 07_feature_engineering.ipynb
+├── 08_data_preprocessing.ipynb
+├── 09_exploratory_data_analysis.ipynb
+├── 10_linear_regression_sales_prediction.ipynb
+├── 11_logistic_regression_classification.ipynb
+├── 12_decision_tree_customer_churn.ipynb
+├── 13_kmeans_clustering.ipynb
+├── 14_time_series_decomposition.ipynb
+│
+└── README.md
+```
+
 
 
 
